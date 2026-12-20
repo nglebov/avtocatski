@@ -1,4 +1,4 @@
-:HL["/avtocatski/_next/static/chunks/0k52_2x-i10ik.css","style"]
+:HL["/avtocatski/_next/static/chunks/1j04c6jr2v-ya.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"eD7yA338-boeppfxSAo-F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ljk7S8jMl9o6MEnF5iqCc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
